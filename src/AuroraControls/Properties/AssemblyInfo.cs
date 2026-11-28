@@ -10,7 +10,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Buku Tamu Digital")]
 [assembly: AssemblyProduct("AuroraControls")]
-[assembly: AssemblyCopyright("Copyright © Robby Gunawan Sutanto - Buku Tamu Digital 2018-2025")]
+[assembly: AssemblyCopyright("Copyright © Robby Gunawan Sutanto - Buku Tamu Digital 2018-2026")]
 [assembly: AssemblyTrademark("Robby Gunawan Sutanto")]
 [assembly: AssemblyCulture("")]
 
@@ -32,5 +32,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers 
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("0.4.7.25041")]
-[assembly: AssemblyFileVersion("0.4.7.25041")]
+[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyFileVersion("1.1.0.0")]
