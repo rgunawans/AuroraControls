@@ -1,5 +1,7 @@
 # AuroraControls
 
+[![NuGet](https://img.shields.io/nuget/v/AuroraControls.svg)](https://www.nuget.org/packages/AuroraControls)
+
 A modern, highly customizable UI component library for .NET WinForms. Designed to deliver clean, flat, and responsive visual enhancements to standard Windows Forms controls.
 
 ![Demo Project Showcase](docs/images/demo_project.png)
@@ -10,6 +12,32 @@ A modern, highly customizable UI component library for .NET WinForms. Designed t
 * **.NET 8.0+** (`net8.0-windows`)
 * **.NET Framework 4.7.2+** (`net472`)
 * **.NET Framework 4.5** (`net45`)
+
+---
+
+### Installation (NuGet)
+
+**.NET CLI:**
+```bash
+dotnet add package AuroraControls
+```
+
+**Package Manager Console:**
+```powershell
+Install-Package AuroraControls
+```
+
+**Quick Usage:**
+```csharp
+using AuroraControls;
+
+// Modern dialog & toast
+AMessageBox.ShowInfo("Data berhasil disimpan.", "Informasi");
+AMessageBox.ShowToast(this, "Tersimpan!", ToastType.Success);
+
+// QR Code / Barcode
+var qr = new ABarcode { Text = "https://github.com/rgunawans/AuroraControls" };
+```
 
 ---
 
