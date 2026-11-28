@@ -16,6 +16,7 @@
     <PackageProjectUrl>https://github.com/rgunawans/AuroraControls</PackageProjectUrl>
     <RepositoryUrl>https://github.com/rgunawans/AuroraControls</RepositoryUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes>Added AMessageBox, ALabelBox, ABarcode components and ATextBox TextCasing support.</PackageReleaseNotes>
     <Tags>winforms;controls;ui;components</Tags>
   </PropertyGroup>

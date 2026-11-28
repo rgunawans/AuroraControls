@@ -167,5 +167,10 @@ Lightweight 1D and 2D barcode generator with custom colors and logo embedding. Z
 
 ---
 
+### License
+Licensed under the [MIT License](LICENSE).
+
+---
+
 ### Support
 Support future development: https://paypal.me/rgunawans
