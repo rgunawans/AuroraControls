@@ -4,7 +4,7 @@
 
 A modern, highly customizable UI component library for .NET WinForms. Designed to deliver clean, flat, and responsive visual enhancements to standard Windows Forms controls.
 
-![Demo Project Showcase](docs/images/demo_project.png)
+![Demo Project Showcase](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/demo_project.png)
 
 ---
 
@@ -46,7 +46,7 @@ var qr = new ABarcode { Text = "https://github.com/rgunawans/AuroraControls" };
 #### 1. AButton
 Enhanced button with async spinner loading, badge notification, progress bar overlay, and custom focus/hover palette.
 
-![AButton](docs/images/component_abutton.png)
+![AButton](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_abutton.png)
 
 * **Async Loading**: `IsLoading = true` renders a smooth spinner and locks user interactions.
 * **Badge Notification**: `BadgeText` & `BadgeBackColor` for top-right notification badges.
@@ -58,7 +58,7 @@ Enhanced button with async spinner loading, badge notification, progress bar ove
 #### 2. ACheckBox
 Supports traditional checkbox and modern toggle switch styling.
 
-![ACheckBox](docs/images/component_acheckbox.png)
+![ACheckBox](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_acheckbox.png)
 
 * **Display Styles**: `Style = CheckBoxStyle.Standard` or `CheckBoxStyle.Switch`.
 * **Switch Customization**: `SwitchOnColor`, `SwitchOffColor`.
@@ -69,7 +69,7 @@ Supports traditional checkbox and modern toggle switch styling.
 #### 3. ATextBox
 Input field with cue banner placeholder, debounced search triggers, text casing, and validation indicators.
 
-![ATextBox](docs/images/component_atextbox.png)
+![ATextBox](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_atextbox.png)
 
 * **Cue Banner**: `PlaceholderText` for watermark/placeholder support.
 * **Debounced Text Changed**: `DebounceDelay` (in ms) and `DebouncedTextChanged` event for real-time search without excessive queries.
@@ -82,7 +82,7 @@ Input field with cue banner placeholder, debounced search triggers, text casing,
 #### 4. ATabControl
 Flat, borderless, container-aware tab control supporting custom header fonts and dark/light palettes.
 
-![ATabControl](docs/images/component_atabcontrol.png)
+![ATabControl](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_atabcontrol.png)
 
 * **Container Color Sync**: `ContainerColor` automatically propagates to child tab page backgrounds.
 * **Header Customization**: `HeaderFont` and `ItemSize` for customized tab sizes.
@@ -93,7 +93,7 @@ Flat, borderless, container-aware tab control supporting custom header fonts and
 #### 5. AMessageBox
 Modern card-style dialog replacing standard WinForms MessageBox.
 
-![AMessageBox](docs/images/component_amessagebox.png)
+![AMessageBox](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_amessagebox.png)
 
 * **Prebuilt Dialog Styles**: Info, Success, Warning, Error (with collapsible error logs/details).
 * **Input Dialog**: `AMessageBox.ShowInput()` for quick prompt dialogs.
@@ -105,7 +105,7 @@ Modern card-style dialog replacing standard WinForms MessageBox.
 #### 6. ALabelTimer
 Live clock and interval timer label with real-time formatting.
 
-![ALabelTimer](docs/images/component_alabeltimer.png)
+![ALabelTimer](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_alabeltimer.png)
 
 * **Format Patterns**: `FormatText` (e.g. `HH:mm:ss`, `dddd, dd MMMM yyyy`).
 * **Culture Support**: `Culture` property for localized date and time formats.
@@ -116,7 +116,7 @@ Live clock and interval timer label with real-time formatting.
 #### 7. ALabelBox
 Modern web-like label with hover effects, URL navigation, and one-click clipboard copying.
 
-![ALabelBox](docs/images/component_alabelbox.png)
+![ALabelBox](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_alabelbox.png)
 
 * **Hover Effects**: `HoverForeColor`, `HoverBackColor`, `HoverUnderline`, and `HoverCursor`.
 * **Hyperlink Navigation**: `IsLink = true`, `Url`, and `LinkClicked` event.
@@ -127,7 +127,7 @@ Modern web-like label with hover effects, URL navigation, and one-click clipboar
 #### 8. ABarcode
 Lightweight 1D and 2D barcode generator with custom colors and logo embedding. Zero external dependencies.
 
-![ABarcode](docs/images/component_abarcode.png)
+![ABarcode](https://raw.githubusercontent.com/rgunawans/AuroraControls/master/docs/images/component_abarcode.png)
 
 * **Symbologies**: 2D `QRCode` (ISO/IEC 18004) and 1D `Code128`, `Code39`, `EAN13`.
 * **Color Customization**: Custom `ForeColor` (bars/modules) and `BackColor`.

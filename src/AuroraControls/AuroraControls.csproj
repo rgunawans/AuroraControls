@@ -9,12 +9,13 @@
 
     <!-- NuGet Package Properties -->
     <PackageId>AuroraControls</PackageId>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Authors>Robby Gunawan Sutanto</Authors>
     <Company>Buku Tamu Digital</Company>
     <Description>A custom UI component library for .NET WinForms.</Description>
     <PackageProjectUrl>https://github.com/rgunawans/AuroraControls</PackageProjectUrl>
     <RepositoryUrl>https://github.com/rgunawans/AuroraControls</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReleaseNotes>Added AMessageBox, ALabelBox, ABarcode components and ATextBox TextCasing support.</PackageReleaseNotes>
