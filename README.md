@@ -9,7 +9,7 @@ A modern, highly customizable UI component library for .NET WinForms. Designed t
 ---
 
 ### Target Frameworks
-* **.NET 8.0+** (`net8.0-windows`)
+* **.NET 10.0+** (`net10.0-windows`)
 * **.NET Framework 4.7.2+** (`net472`)
 * **.NET Framework 4.5** (`net45`)
 
@@ -157,7 +157,7 @@ Lightweight 1D and 2D barcode generator with custom colors and logo embedding. Z
 
 4. **Run demo application:**
    ```bash
-   dotnet run --project src/DemoProject/DemoProject.csproj -f net8.0-windows
+   dotnet run --project src/DemoProject/DemoProject.csproj -f net10.0-windows
    ```
 
 5. **Generate NuGet package:**
