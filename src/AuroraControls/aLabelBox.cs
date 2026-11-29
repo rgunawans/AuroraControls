@@ -81,6 +81,7 @@ namespace AuroraControls
         [Category("Extended Properties - Hover")]
         [Description("Color of the text when mouse hovers over the control.")]
         [DisplayName("Hover ForeColor")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color HoverForeColor
         {
             get => _hoverForeColor;
@@ -98,6 +99,7 @@ namespace AuroraControls
         [Category("Extended Properties - Hover")]
         [Description("Background color when mouse hovers over the control.")]
         [DisplayName("Hover BackColor")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color HoverBackColor
         {
             get => _hoverBackColor;
@@ -133,6 +135,7 @@ namespace AuroraControls
         [Category("Extended Properties - Hover")]
         [Description("Cursor displayed when mouse hovers over the control.")]
         [DisplayName("Hover Cursor")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Cursor HoverCursor
         {
             get => _hoverCursor;

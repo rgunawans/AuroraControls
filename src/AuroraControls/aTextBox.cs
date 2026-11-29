@@ -276,6 +276,7 @@ namespace AuroraControls
         [Browsable(false)]
         [EditorBrowsable(EditorBrowsableState.Never)]
         [Obsolete("Use UnfocusedColor instead.")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Color unFocusedColor
         {
             get => UnfocusedColor;
@@ -324,6 +325,7 @@ namespace AuroraControls
         [Browsable(false)]
         [EditorBrowsable(EditorBrowsableState.Never)]
         [Obsolete("Use UnfocusedTextColor instead.")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Color unFocusedTextColor
         {
             get => UnfocusedTextColor;

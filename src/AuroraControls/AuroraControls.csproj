@@ -9,7 +9,7 @@
 
     <!-- NuGet Package Properties -->
     <PackageId>AuroraControls</PackageId>
-    <Version>1.1.1</Version>
+    <Version>2.0.0</Version>
     <Authors>Robby Gunawan Sutanto</Authors>
     <Company>Buku Tamu Digital</Company>
     <Description>A custom UI component library for .NET WinForms.</Description>
@@ -28,7 +28,7 @@
 
   <PropertyGroup>
     <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
-    <NoWarn>$(NoWarn);CA1416;WFO1000</NoWarn>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
   </PropertyGroup>
 
 </Project>

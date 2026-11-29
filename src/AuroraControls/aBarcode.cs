@@ -228,6 +228,7 @@ namespace AuroraControls
         /// </summary>
         [Category("Barcode 1D Text")]
         [Description("Font for human-readable text below 1D barcodes.")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Font TextFont
         {
             get => _textFont;

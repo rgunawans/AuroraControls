@@ -93,6 +93,7 @@ namespace AuroraControls
         [Category("Extended Properties")]
         [Description("Culture Info")]
         [DisplayName("Culture")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public CultureInfo Culture
         {
             get => _culture;
