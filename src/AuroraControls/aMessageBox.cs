@@ -725,9 +725,13 @@ namespace AuroraControls
         private bool _isHovered;
         private bool _isPressed;
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool IsPrimary { get; set; } = true;
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool IsDarkTheme { get; set; } = false;
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Color AccentColor { get; set; } = Color.FromArgb(94, 44, 165);
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int CornerRadius { get; set; } = 8;
 
         public ModernCardButton()

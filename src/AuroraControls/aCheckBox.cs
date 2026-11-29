@@ -66,6 +66,7 @@ namespace AuroraControls
         [Category("Appearance")]
         [Description("Color of the toggle track when active/checked.")]
         [DisplayName("Switch On Color")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color SwitchOnColor
         {
             get => _switchOnColor;
@@ -83,6 +84,7 @@ namespace AuroraControls
         [Category("Appearance")]
         [Description("Color of the toggle track when inactive/unchecked.")]
         [DisplayName("Switch Off Color")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color SwitchOffColor
         {
             get => _switchOffColor;
@@ -100,6 +102,7 @@ namespace AuroraControls
         [Category("Appearance")]
         [Description("Color of the switch circular thumb.")]
         [DisplayName("Switch Thumb Color")]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
         public Color SwitchThumbColor
         {
             get => _switchThumbColor;
